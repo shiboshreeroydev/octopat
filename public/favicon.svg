@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0d1126"/>
+  <!-- lantern -->
+  <rect x="28" y="6" width="8" height="5" rx="2" fill="#e8b34b"/>
+  <path d="M22 16h20l3 8v20l-3 8H22l-3-8V24z" fill="#1c2342" stroke="#e8b34b" stroke-width="3"/>
+  <circle cx="32" cy="34" r="8" fill="#ffe1a1"/>
+  <circle cx="32" cy="34" r="13" fill="#e8b34b" opacity="0.25"/>
+  <rect x="24" y="54" width="16" height="4" rx="2" fill="#e8b34b"/>
+</svg>
